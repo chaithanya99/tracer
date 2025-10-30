@@ -16,4 +16,4 @@ from examples.app import run_concurrent
 
 if __name__ == "__main__":
     run_concurrent()
-    print("✅ Done! Check trace_log.jsonl")
+    print("Done! Check trace_log.jsonl")

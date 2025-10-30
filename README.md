@@ -4,11 +4,11 @@ A Python tracing library using monkey patching for concurrent threads. Automatic
 
 ## Features
 
-- 🔍 **Automatic tracing** - Monkey-patch functions and libraries for automatic instrumentation
-- 🧵 **Thread-safe** - Uses `contextvars` to handle concurrent threads correctly
-- 📊 **Hierarchical spans** - Track parent-child relationships between operations
-- 🔌 **Extensible** - Easy to add instrumentation for any library or custom function
-- 📝 **JSONL output** - Traces saved in JSON Lines format for easy processing
+- **Automatic tracing** - Monkey-patch functions and libraries for automatic instrumentation
+- **Thread-safe** - Uses `contextvars` to handle concurrent threads correctly
+- **Hierarchical spans** - Track parent-child relationships between operations
+- **Extensible** - Easy to add instrumentation for any library or custom function
+- **JSONL output** - Traces saved in JSON Lines format for easy processing
 
 ## Project Structure
 
@@ -67,7 +67,7 @@ Tracing GET request
 Tracing GET request
 ('https://httpbin.org/get',) {}
 ('https://example.com',) {}
-✅ Done! Check trace_log.jsonl
+Done! Check trace_log.jsonl
 ```
 
 **Viewing the trace tree:**

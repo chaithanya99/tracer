@@ -28,12 +28,6 @@ def print_trace_tree(spans):
 def read_traces(file_path=None):
     """
     Read trace spans from a JSONL file.
-
-    Args:
-        file_path: Path to the trace log file (default: trace_log.jsonl in current directory)
-
-    Returns:
-        List of span dictionaries
     """
     if file_path is None:
         # Default to trace_log.jsonl in the current working directory
