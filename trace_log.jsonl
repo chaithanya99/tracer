@@ -1,0 +1,7 @@
+{"name": "Session.send", "start_time": 1761802351.975816, "end_time": 1761802352.762229, "span_id": "d3bac3ea01824e80801e26b6353ed4b0", "parent_id": "70989effb3db4a69875f7944e16133cb", "children": []}
+{"name": "GET request", "start_time": 1761802351.972096, "end_time": 1761802352.762497, "span_id": "70989effb3db4a69875f7944e16133cb", "parent_id": "355c5956271d47eba338d8b67a9b027a", "children": ["d3bac3ea01824e80801e26b6353ed4b0"]}
+{"name": "fetch(https://example.com)", "start_time": 1761802351.972085, "end_time": 1761802352.867889, "span_id": "355c5956271d47eba338d8b67a9b027a", "parent_id": null, "children": ["70989effb3db4a69875f7944e16133cb"]}
+{"name": "Session.send", "start_time": 1761802351.976035, "end_time": 1761802353.026212, "span_id": "c989afa5e5dd41e29076599f931eba72", "parent_id": "2ff950a7b72c4e38b8c7939ac71a9506", "children": []}
+{"name": "GET request", "start_time": 1761802351.972172, "end_time": 1761802353.026297, "span_id": "2ff950a7b72c4e38b8c7939ac71a9506", "parent_id": "9b599e599fb04714a24901eeee8c79df", "children": ["c989afa5e5dd41e29076599f931eba72"]}
+{"name": "fetch(https://httpbin.org/get)", "start_time": 1761802351.9721441, "end_time": 1761802353.1282308, "span_id": "9b599e599fb04714a24901eeee8c79df", "parent_id": null, "children": ["2ff950a7b72c4e38b8c7939ac71a9506"]}
+{"name": "run_concurrent", "start_time": 1761802351.972001, "end_time": 1761802353.1286132, "span_id": "0f5a494a650d4339bb28a39c02d4c800", "parent_id": null, "children": []}
